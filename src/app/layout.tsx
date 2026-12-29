@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     template: "%s | Since 41 Tours & Travels",
   },
   description:
-    "Premium international & domestic tour packages, UAE/Oman/Bahrain/Schengen/Germany visa assistance, Germany career opportunities, flights, train & bus booking, and E-Seva services in Irinjalakuda, Kerala.",
+    "Premium international & domestic tour packages, UAE / Dubai and Gulf visiting visa services, Schengen & Germany visa assistance, Germany Opportunity Card & career programmes, and flight, train & bus booking in Irinjalakuda, Kerala.",
   keywords: [
     "Since 41 Tours and Travels",
     "Irinjalakuda travel agency",
@@ -41,12 +41,13 @@ export const metadata: Metadata = {
     "Malaysia package Kerala",
     "Thailand package Kerala",
     "Lakshadweep package",
+    "UAE Dubai visit visa Kerala",
+    "Gulf visiting visa Irinjalakuda",
+    "Visiting visa services Kerala",
     "Germany Opportunity Card Kerala",
     "Ausbildung Kerala",
     "Schengen visa Irinjalakuda",
-    "UAE visit visa Thrissur",
     "Flight booking Irinjalakuda",
-    "E-Seva Irinjalakuda",
   ],
   openGraph: {
     type: "website",

@@ -22,9 +22,9 @@ export function Footer() {
               />
             </Link>
             <p className="text-sm text-white/75 leading-relaxed max-w-xs">
-              Travel, holiday planning, visa assistance, flight bookings, Germany
-              career guidance, and everyday e-Seva services under one roof in
-              Irinjalakuda, Kerala.
+              International &amp; domestic holidays, UAE / Dubai and Gulf visiting
+              visas, Schengen &amp; Germany visa assistance, Germany Opportunity Card
+              guidance, and flight bookings in Irinjalakuda, Kerala.
             </p>
             <div className="flex items-center gap-3 pt-1">
               <a
@@ -66,12 +66,12 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/visa-services" className="hover:text-gold-300 transition-colors">
-                  Visa &amp; Immigration Assistance
+                  Visiting Visa Services (UAE / Dubai &amp; Gulf)
                 </Link>
               </li>
               <li>
                 <Link href="/germany-opportunities" className="hover:text-gold-300 transition-colors">
-                  Germany Career &amp; Opportunities
+                  Germany Opportunity Card &amp; Careers
                 </Link>
               </li>
               <li>
@@ -80,8 +80,8 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/other-services" className="hover:text-gold-300 transition-colors">
-                  E-Seva &amp; Utility Services
+                <Link href="/about" className="hover:text-gold-300 transition-colors">
+                  About Since 41
                 </Link>
               </li>
             </ul>
@@ -125,8 +125,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/about" className="hover:text-gold-300 transition-colors">
-                  About Since 41
+                <Link
+                  href="/visa-services#uae-visit-visa"
+                  className="hover:text-gold-300 transition-colors"
+                >
+                  UAE / Dubai Visit Visa
                 </Link>
               </li>
             </ul>

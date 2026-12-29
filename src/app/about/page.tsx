@@ -8,7 +8,7 @@ import { SITE, buildWhatsAppUrl } from "@/data/site";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Learn about Since 41 Tours & Travels in Irinjalakuda, Kerala — your trusted partner for holiday planning, visas, flight bookings, Germany career guidance, and E-Seva services.",
+    "Learn about Since 41 Tours & Travels in Irinjalakuda, Kerala — your trusted partner for tour packages, UAE / Dubai & Gulf visiting visas, flight bookings, and Germany opportunity guidance.",
 };
 
 const PILLARS = [
@@ -40,7 +40,7 @@ export default function AboutPage() {
       <PageHeader
         eyebrow="Who We Are"
         title="About Since 41 Tours & Travels"
-        subtitle="A modern travel, tourism, visa assistance, overseas opportunity, and citizen-service brand proudly rooted in Irinjalakuda, Kerala."
+        subtitle="A modern travel, tourism, visiting visa assistance, and Germany overseas opportunity brand proudly rooted in Irinjalakuda, Kerala."
         breadcrumbs={[{ label: "About Us" }]}
       />
 
@@ -73,14 +73,14 @@ export default function AboutPage() {
                 LF Square Building · Tana, Irinjalakuda
               </p>
               <h2 className="font-display text-3xl sm:text-4xl font-bold text-navy-900 leading-tight">
-                Travel, Visas, Overseas Pathways &amp; Everyday Services — All Under One Roof.
+                Tours, Visiting Visas, Flights &amp; Germany Opportunities — All Under One Roof.
               </h2>
               <p className="text-sm sm:text-base text-muted leading-relaxed">
                 Since 41 Tours &amp; Travels serves families, students, working professionals, and
                 global travellers across Irinjalakuda, Thrissur, and Kerala. Whether you are
-                booking an upcoming Malaysia, Thailand, or Lakshadweep holiday, organizing a UAE or
-                Schengen visa file, reserving flights and trains, exploring Germany career
-                pathways, or completing essential e-Seva applications — our desk brings clarity,
+                booking an upcoming Malaysia, Thailand, or Lakshadweep holiday, organizing a UAE /
+                Dubai, Oman, Bahrain, or Schengen visiting visa file, reserving flights and trains,
+                or exploring Germany Opportunity Card and career pathways — our desk brings clarity,
                 warmth, and responsiveness to every step.
               </p>
               <p className="text-sm sm:text-base text-muted leading-relaxed">

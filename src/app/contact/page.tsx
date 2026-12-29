@@ -16,7 +16,7 @@ export default function ContactPage() {
       <PageHeader
         eyebrow="Get in Touch"
         title="Contact Since 41 Tours & Travels"
-        subtitle="Visit our office in Tana, Irinjalakuda or reach our 24×7 helpline on WhatsApp for bookings, visas, Germany counselling, and e-Seva assistance."
+        subtitle="Visit our office in Tana, Irinjalakuda or reach our 24×7 helpline on WhatsApp for tour packages, visiting visas, flight bookings, and Germany Opportunity Card counselling."
         breadcrumbs={[{ label: "Contact Us" }]}
       />
 

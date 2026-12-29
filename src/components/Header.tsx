@@ -10,10 +10,9 @@ import { SITE, buildWhatsAppUrl } from "@/data/site";
 const NAV_LINKS = [
   { href: "/packages", label: "Packages" },
   { href: "/domestic-tours", label: "Domestic" },
-  { href: "/visa-services", label: "Visas" },
+  { href: "/visa-services", label: "Visiting Visas" },
   { href: "/germany-opportunities", label: "Germany" },
   { href: "/ticket-booking", label: "Tickets" },
-  { href: "/other-services", label: "E-Seva" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
 ];

@@ -1,7 +1,7 @@
 export interface VisaService {
   slug: string;
   name: string;
-  category: "Visit Visa" | "European & Schengen" | "Career & Work";
+  category: "Visiting Visa" | "European & Schengen" | "Career & Work";
   image: string;
   imageAlt: string;
   summary: string;
@@ -24,23 +24,18 @@ export interface DealSlot {
   note: string;
 }
 
-export interface OtherService {
-  id: string;
-  name: string;
-  tagline: string;
-  description: string;
-  examples: string[];
-}
+export const GULF_VISITING_VISA_NOTE =
+  "Planning a family or tourist visit to another Gulf country? Contact our Irinjalakuda desk on WhatsApp to confirm currently available visiting visa options, required documents, and applicable fees.";
 
 export const VISA_SERVICES: VisaService[] = [
   {
     slug: "uae-visit-visa",
-    name: "UAE Visit Visa",
-    category: "Visit Visa",
+    name: "UAE / Dubai Visit Visa",
+    category: "Visiting Visa",
     image: "/images/destinations/dubai-uae.jpg",
     imageAlt: "Dubai skyline and Burj Khalifa glowing at twilight in the UAE",
     summary:
-      "End-to-end documentation review and application submission guidance for short-stay tourist and family visit travel to Dubai, Abu Dhabi, and the UAE.",
+      "End-to-end documentation review and application submission guidance for short-stay tourist and family visiting visas to Dubai, Abu Dhabi, and across the UAE.",
     documents: [
       "Valid Passport (minimum 6 months validity recommended)",
       "Recent white-background passport-size photograph",
@@ -53,11 +48,11 @@ export const VISA_SERVICES: VisaService[] = [
   {
     slug: "oman-visit-visa",
     name: "Oman Visit Visa",
-    category: "Visit Visa",
+    category: "Visiting Visa",
     image: "/images/destinations/dubai-uae.jpg",
-    imageAlt: "Gulf skyline representing Oman visit visa assistance",
+    imageAlt: "Gulf skyline representing Oman visiting visa assistance",
     summary:
-      "Structured assistance with Oman visit visa documentation, form verification, and travel readiness for family visits and tourism.",
+      "Structured assistance with Oman visiting visa documentation, form verification, and travel readiness for family visits and tourism.",
     documents: [
       "Valid Passport with sufficient remaining validity",
       "Passport-size digital photograph",
@@ -70,11 +65,11 @@ export const VISA_SERVICES: VisaService[] = [
   {
     slug: "bahrain-visit-visa",
     name: "Bahrain Visit Visa",
-    category: "Visit Visa",
+    category: "Visiting Visa",
     image: "/images/destinations/dubai-uae.jpg",
-    imageAlt: "Modern Middle East skyline representing Bahrain visit visa assistance",
+    imageAlt: "Modern Gulf skyline representing Bahrain visiting visa assistance",
     summary:
-      "Guided application support for Bahrain visit visas with careful document screening to minimize avoidable application errors.",
+      "Guided application support for Bahrain visiting visas with careful document screening to minimize avoidable application errors.",
     documents: [
       "Passport bio-page clear scan (minimum validity required)",
       "Recent digital photograph",
@@ -241,56 +236,5 @@ export const EDITABLE_DEAL_SLOTS: DealSlot[] = [
     route: "Kochi (COK) ↔ Frankfurt / Munich / Major Schengen Hubs",
     status: "Confirm Live Availability",
     note: "Ask about extra student or migrant baggage options offered directly by participating carriers.",
-  },
-];
-
-export const OTHER_SERVICES: OtherService[] = [
-  {
-    id: "e-seva",
-    name: "E-Seva Services",
-    tagline: "Fast, accurate digital citizen assistance in Irinjalakuda.",
-    description:
-      "Walk into our LF Square Building office for reliable day-to-day e-Seva assistance, document scanning, online form filing, and print support.",
-    examples: [
-      "Passport & document-related online forms",
-      "PAN, utility bills & digital certificate assistance",
-      "Scanning, resizing & compliant document uploads",
-    ],
-  },
-  {
-    id: "govt-applications",
-    name: "Online Government Applications",
-    tagline: "Guided submission for central & state online portals.",
-    description:
-      "Careful data entry and verification help for public online applications so applicants avoid typographical rejections and missed deadlines.",
-    examples: [
-      "PSC / exam / scholarship portal assistance",
-      "Birth, income, nativity & basic certificate applications",
-      "Vehicle / insurance / renewal portal support",
-    ],
-  },
-  {
-    id: "mini-atm",
-    name: "Mini ATM Services",
-    tagline: "Convenient neighborhood cash & banking utility access.",
-    description:
-      "Quick, secure Mini ATM and assisted banking transactions right at Tana, Irinjalakuda for residents and travelers.",
-    examples: [
-      "Assisted cash withdrawal support",
-      "Balance enquiry services",
-      "Everyday banking convenience",
-    ],
-  },
-  {
-    id: "money-transfer",
-    name: "Money Transfer Services",
-    tagline: "Safe and prompt remittance assistance.",
-    description:
-      "Reliable domestic money transfer services with transparent receipts and helpful front-desk guidance for families and working professionals.",
-    examples: [
-      "Assisted domestic bank transfers",
-      "Clear transaction confirmation slips",
-      "Friendly local desk support",
-    ],
   },
 ];

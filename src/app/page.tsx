@@ -8,7 +8,6 @@ import {
   ShieldCheck,
   Plane,
   Briefcase,
-  Building2,
   MapPin,
   Phone,
   Mail,
@@ -22,7 +21,7 @@ import {
 } from "lucide-react";
 import { HeroVideoSection } from "@/components/HeroVideoSection";
 import { INTERNATIONAL_PACKAGES, DOMESTIC_DESTINATIONS } from "@/data/packages";
-import { VISA_SERVICES, OTHER_SERVICES, TICKET_SERVICES } from "@/data/services";
+import { VISA_SERVICES, TICKET_SERVICES, GULF_VISITING_VISA_NOTE } from "@/data/services";
 import { GERMANY_OPPORTUNITIES, GERMANY_DISCLAIMER } from "@/data/germany";
 import { SITE, buildWhatsAppUrl } from "@/data/site";
 
@@ -30,7 +29,7 @@ const WHY_CHOOSE_ITEMS = [
   {
     icon: Compass,
     title: "All-in-One Travel Desk",
-    text: "International holidays, domestic tours, flights, trains, buses, visas, and e-Seva managed from a single trusted office in Irinjalakuda.",
+    text: "International holidays, domestic tours, flights, trains, buses, visiting visas, and Germany career pathways from one trusted office in Irinjalakuda.",
   },
   {
     icon: ShieldCheck,
@@ -66,7 +65,7 @@ const TESTIMONIALS_PLACEHOLDER = [
     quote:
       "Replace with verified client review from families or professionals assisted at our LF Square Building office in Irinjalakuda.",
     name: "Verified Guest Name",
-    trip: "Ticket & E-Seva · Placeholder",
+    trip: "Flight & Ticket Booking · Placeholder",
   },
 ];
 
@@ -101,8 +100,8 @@ export default function HomePage() {
               className="rounded-2xl bg-cream px-4 py-3.5 hover:bg-navy-900 hover:text-white transition-colors group"
             >
               <ShieldCheck className="w-5 h-5 text-gold-600 mb-1.5" />
-              <p className="text-xs font-bold">Visa Services</p>
-              <p className="text-[11px] text-muted group-hover:text-white/70">GCC &amp; Europe</p>
+              <p className="text-xs font-bold">Visiting Visas</p>
+              <p className="text-[11px] text-muted group-hover:text-white/70">UAE / Dubai &amp; Gulf</p>
             </Link>
             <Link
               href="/germany-opportunities"
@@ -272,9 +271,9 @@ export default function HomePage() {
             {[
               {
                 name: "UAE & Dubai",
-                sub: "Visit Visa & Holidays",
+                sub: "Visiting Visa & Holidays",
                 img: "/images/destinations/dubai-uae.jpg",
-                href: "/visa-services",
+                href: "/visa-services#uae-visit-visa",
               },
               {
                 name: "Malaysia",
@@ -408,18 +407,20 @@ export default function HomePage() {
                 Documentation &amp; Filing Desk
               </p>
               <h2 className="font-display text-2xl sm:text-3xl font-bold text-navy-900 mt-1.5">
-                Visa &amp; Immigration Services
+                Visiting Visa &amp; Immigration Services
               </h2>
               <p className="text-sm text-muted mt-2 max-w-xl">
-                Checklist preparation, VFS appointment assistance, and submission guidance for
-                visit, Schengen, Germany, Opportunity Card, and work visa applications.
+                Dedicated visiting visa assistance for UAE / Dubai, Oman, Bahrain, and other
+                applicable Gulf countries, alongside Schengen, Germany, VFS appointment, and
+                Opportunity Card guidance.
               </p>
 
               <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {VISA_SERVICES.map((visa) => (
-                  <div
+                  <Link
                     key={visa.slug}
-                    className="flex items-start gap-2.5 rounded-2xl bg-cream/80 px-4 py-3 border border-navy-900/6"
+                    href={`/visa-services#${visa.slug}`}
+                    className="flex items-start gap-2.5 rounded-2xl bg-cream/80 hover:bg-white hover:border-gold-500/60 px-4 py-3 border border-navy-900/6 transition-colors"
                   >
                     <CheckCircle2 className="w-4 h-4 text-gold-600 shrink-0 mt-0.5" />
                     <div>
@@ -428,7 +429,7 @@ export default function HomePage() {
                       </p>
                       <p className="text-[11px] text-muted">{visa.category}</p>
                     </div>
-                  </div>
+                  </Link>
                 ))}
               </div>
 
@@ -545,7 +546,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 8. Why Choose Since 41 + E-Seva Utility Strip */}
+      {/* 8. Why Choose Since 41 + Visiting Visa Banner */}
       <section className="py-16 sm:py-22 bg-navy-900 text-white">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="text-center max-w-2xl mx-auto mb-12">
@@ -572,28 +573,40 @@ export default function HomePage() {
             ))}
           </div>
 
-          {/* Other Services Mini Banner */}
+          {/* Visiting Visa Mini Banner */}
           <div className="mt-10 rounded-3xl border border-gold-400/25 bg-navy-950/70 p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-            <div className="space-y-1.5">
+            <div className="space-y-1.5 max-w-2xl">
               <p className="text-xs font-semibold uppercase tracking-[0.16em] text-gold-400 inline-flex items-center gap-1.5">
-                <Building2 className="w-3.5 h-3.5" />
-                Everyday Citizen &amp; Financial Services
+                <ShieldCheck className="w-3.5 h-3.5" />
+                Core Service · Visiting Visa Desk
               </p>
               <h3 className="font-display text-2xl font-bold">
-                E-Seva, Govt Applications, Mini ATM &amp; Money Transfer
+                UAE / Dubai &amp; Gulf Visiting Visa Assistance
               </h3>
-              <p className="text-sm text-white/75">
-                {OTHER_SERVICES.map((s) => s.name).join(" · ")} — conveniently available at our
-                Tana, Irinjalakuda office.
+              <p className="text-sm text-white/75 leading-relaxed">
+                {GULF_VISITING_VISA_NOTE}
               </p>
             </div>
-            <Link
-              href="/other-services"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold text-sm px-6 py-3 shrink-0 transition-colors"
-            >
-              Explore Other Services
-              <ArrowRight className="w-4 h-4" />
-            </Link>
+            <div className="flex flex-wrap gap-3 shrink-0">
+              <Link
+                href="/visa-services"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold text-sm px-6 py-3 transition-colors"
+              >
+                Visiting Visa Details
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+              <a
+                href={buildWhatsAppUrl(
+                  "Hello Since 41 Tours & Travels! I would like to enquire about UAE / Dubai or Gulf country visiting visa services."
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-full border border-white/25 hover:bg-white/10 text-white font-semibold text-sm px-5 py-3 transition-colors"
+              >
+                <MessageCircle className="w-4 h-4 text-gold-400" />
+                WhatsApp Desk
+              </a>
+            </div>
           </div>
         </div>
       </section>

@@ -11,7 +11,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/visa-services",
     "/germany-opportunities",
     "/ticket-booking",
-    "/other-services",
     "/about",
     "/contact",
   ].map((route) => ({
